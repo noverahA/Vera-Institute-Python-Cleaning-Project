@@ -3,6 +3,8 @@
 
 ## Introduction
 This project is a python script that ingests jail reports from the months July, August, and September 2024, processes it according to the below specifications, and outputs the processed data to a csv file.
+Data was obtained from [BSCC Jail Profile System](https://jpjdreporting.bscc.ca.gov/jps-query)
+
 
 ## Assumptions and Approach
 Given that each data excel file was required to be individually processed by the python script, I implemented all processing behaviors as functions for modularity and scalability, and a main processing function that executes all cleaning functions and produces the desired csv file. 
@@ -21,3 +23,9 @@ Note: I was able to implement a majority of the cleaning functions, with the exc
 - `July2024JailReport_processed.csv`, `Aug2024JailReport_processed.csv`, `Sept2024JailReport_processed.csv`: Cleaned output files
 - `notebook.ipynb` : The Jupyter notebook from which I developed and tested my functions 
 - `README.md`: The current documentation file you are reading XD
+
+# To download files: 
+- For individual files: go to the desired file, click the name to open it and press the Download button (or the Raw button and then right-click and choose "Save as").
+- For the entire project, click the green "Code" button, select “Download ZIP”. Then unzip the folder on your computer to access all the files.
+- Or [Access the files in Google Drive](https://drive.google.com/drive/folders/1AAf3WiksVfIbkvyHN0I5yub_UFQNmEy2?usp=sharing)
+ 
